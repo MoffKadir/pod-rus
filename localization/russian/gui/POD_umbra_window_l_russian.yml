@@ -9,17 +9,8 @@
  PlanetarygiftsAddicionalChancePlus50: "#weak (+200% шанса из-за вашего [Concept('piety_level', 'уровня набожности')|E])#!"
  PlanetarygiftsAddicionalChancePlus75: "#weak (+300% шанса из-за вашего [Concept('piety_level', 'уровня набожности')|E])#!"
 
- PLAYER_UMBRA_APTITUDE_MULT: "[GetPlayer.MakeScope.ScriptValue('umbra_aptitude_mult')|P0%]"
- PLAYER_UMBRA_SENSE: "[GetPlayer.MakeScope.ScriptValue('umbra_sense_value')|P0]%"
-
- buildings_umbra_aptitude_trod: "[Concept('duchy_building', 'Герцогская постройка')|E] тродов"
-
  BASE_PROGRESS_VALUE: "Базовый прогресс"
  BASE_APTITUDE_VALUE: "Базовая пригодность"
-
- UMBRA_APTITUDE_CONCEPT: "#TOOLTIP:game_concept_umbra_aptitude_desc #E Пригодность Умбры#!#!"
- UMBRA_SENSE_CONCEPT: "#TOOLTIP:game_concept_umbra_sense_desc #E Чувство Умбры#!#!"
- SPLAT_VALUE: "[Concept('splat', 'Вид')|E]"
 
  # Explore
  umbra_explorer_window: "Исследователь [Concept('umbra', 'Умбры')|E]"
@@ -27,9 +18,10 @@
  UMBRA_EXPLORER_WINDOW_CURRENTLY_APPOINTED: "Назначенный исследователь"
  UMBRA_EXPLORAITON_PROGRESS: "Прогресс: [GetPlayer.MakeScope.ScriptValue('local_umbra_progress')|V0]/[GetPlayer.MakeScope.ScriptValue('local_umbra_size')|V0] на пути к следующему открытию"
  UMBRA_APTITUDE: "Ежемесячный прирост прогресса: #P;L +[Character.MakeScope.ScriptValue('umbra_aptitude')|P0]#!"
- umbra_aptitude_tt: "[Character.MakeScope.GetScriptValueDesc('umbra_aptitude')]"
+ umbra_aptitude_tt: "Базовый прогресс: [EmptyScope.ScriptValue('umbra_aptitude_base')|P0]\n[Character.GetModifierDescription('POD_terrain_umbra_aptitude_advantage')]"
+ umbra_aptitude_mult_tt: "Базовое значение: [EmptyScope.ScriptValue('umbra_aptitude_mult_base')|P0%]\n[Character.GetModifierDescription('POD_terrain_umbra_aptitude_advantage')]"
  UMBRA_SENSE: "Чувство Умбры: #P;L +[Character.MakeScope.ScriptValue('umbra_sense_value')|P0]%#!"
- umbra_sense_tt: "[Character.MakeScope.GetScriptValueDesc('umbra_sense_value')]"
+ umbra_sense_tt: "Базовое значение: #P [EmptyScope.ScriptValue('umbra_sense_base_value')|0]%#!\n[Character.GetModifierDescription('POD_terrain_umbra_sense_advantage')]"
  CURRENT_EXPLORATION_PLACE: "В настоящее время исследует: "
  GAINS_UMBRA_PROGRESS: "Получает прогресс $VALUE|+0$"
  GAINED_UMBRA_PROGRESS: "Получен прогресс $VALUE|+0$"
@@ -1510,11 +1502,11 @@
 
  umbra_realm_mirror_zone: "Зеркальная зона"
  umbra_realm_mirror_zone_desc: "Таинственная Зеркальная зона любит показывать своим «гостям» то, что могло бы быть."
- mirror_zone_effect_desc: "#TOOLTIP:game_concept_umbra_aptitude_desc #E Пригодность Умбры#!#!: [grace_i]#P +25%#!"
+ mirror_zone_effect_desc: ""
 
  umbra_realm_null_zone: "Тропы Древних"
  umbra_realm_null_zone_desc: "Тропы Древних представляют собой лабиринт узких тропинок, ведущих в большинство миров [Concept('umbra', 'Умбры')|E]. Ориентироваться здесь сложно, так как дороги постоянно меняются и выглядят одинаково."
- null_zone_effect_desc: "#TOOLTIP:game_concept_umbra_aptitude_desc #E Пригодность Умбры#!#!: [grace_i]#P +25%#!"
+ null_zone_effect_desc: ""
 
  umbra_realm_neter_khertet: "Нетер-кхертет"
  umbra_realm_neter_khertet_desc: "До основания [UmbraGlossaryLocalized('dark_kingdom_of_sand','Тёмного королевства Песка')] египетские мертвецы обитали в Нетер-Кхертете, «божественной жизни после смерти»."
