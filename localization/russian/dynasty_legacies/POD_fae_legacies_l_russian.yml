@@ -8,7 +8,7 @@
  aesin_legacy_track_name: "Наследие Асов"
  aesin_legacy_track_desc: "Дом природы."
  aesin_legacy_1_name: "Зов природы"
- aesin_legacy_1_perk: "#flavor Дом Асов объявил о своей власти над дикой природой. Сами Грёзы направят диких животных исполнять нашу волю.#!"
+ aesin_legacy_1_perk: "Доступны различные [Concept('POD_animals_maa', 'звериные')|E] [Concept('men_at_arms', 'профессионалы')|E]\n#flavor Дом Асов объявил о своей власти над дикой природой. Сами Грёзы направят диких животных исполнять нашу волю.#!"
  aesin_legacy_2_name: "Слуги асов"
  aesin_legacy_2_perk: "#flavor «Сама природа — наши владения. Так провозгласили Грёзы!»#!"
  aesin_legacy_3_name: "Достойная добыча"
@@ -230,7 +230,7 @@
  common_fae_legacy_4_name: "Верность нашей природе"
  common_fae_legacy_4_perk: "Улучшает [Concept('revelry', 'веселье')|E], удвоив полученный гламур.\n#flavor В конце концов, мы — феи.#!"
  common_fae_legacy_5_name: "Признанные Грёзами"
- common_fae_legacy_5_perk: "[GetPlayer.Custom('PODFaeLegacyNobleHouse')]\nИсследователи [grace_i][Concept('umbra', 'Умбры')|E] больше не требуют содержания.\n@grace_icon![umbra_sense|E]: #P +20%#!\n#flavor Купаясь в славе Грёз, мы будем благородными!#!"
+ common_fae_legacy_5_perk: "[GetPlayer.Custom('PODFaeLegacyNobleHouse')]\nИсследователи [grace_i][Concept('umbra', 'Умбры')|E] больше не требуют содержания.\n#flavor Купаясь в славе Грёз, мы будем благородными!#!"
  PODFaeLegacyNobleHouse_noble: "Дополнительные требования для [Concept('dynasty_perks', 'наследий династий')|E] фей: #P -30%#!."
  PODFaeLegacyNobleHouse_commoner: "Разблокирует [Concept('decision', 'цель')|E], позволяющую создать свой благородный дом."
 
